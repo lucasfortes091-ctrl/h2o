@@ -1,0 +1,6 @@
+{
+  "name": "H2Lens",
+  "description": "Plataforma técnica de rastreabilidade imutável estilo GitLens para auditoria de eletrolisadores de hidrogênio verde (PEM) com encadeamento SHA-256.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
